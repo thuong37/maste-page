@@ -30,8 +30,8 @@ Màn hình là trang giới thiệu một công ty: thương hiệu, thông tin 
 
 ### 3.1 Khối thương hiệu
 
-- **Thành phần:** ảnh bìa; logo; tên công ty kèm biểu tượng huy hiệu màu cam nếu là công ty có độ uy tín cao (mọi công ty trên EasyCV đều đã được xác thực, nên biểu tượng này không phải dấu xác thực); hàng thông tin ngắn gồm các lĩnh vực hoạt động và liên kết website (mở tab mới); nút **Theo dõi**.
-- **Nút Theo dõi:** giống thẻ công ty ở màn hình Khám phá. Chưa đăng nhập thì yêu cầu đăng nhập trước. Đã đăng nhập thì bấm để theo dõi/bỏ theo dõi; nút đổi giữa "+ Theo dõi (N)" và "✓ Đang theo dõi (N+1)". Số người theo dõi hơn 1.000 được rút gọn dạng "1,2k".
+- **Thành phần:** ảnh bìa; logo; tên công ty kèm biểu tượng huy hiệu màu cam nếu là công ty có độ uy tín cao (công ty có trên 10.000 người theo dõi; mọi công ty trên EasyCV đều đã được xác thực, nên biểu tượng này không phải dấu xác thực); hàng thông tin ngắn gồm các lĩnh vực hoạt động và liên kết website (mở tab mới); nút **Theo dõi**.
+- **Nút Theo dõi:** giống thẻ công ty ở màn hình Khám phá. Chưa đăng nhập thì yêu cầu đăng nhập trước; đăng nhập xong công ty đó được theo dõi luôn, không cần bấm lại. Đã đăng nhập thì bấm để theo dõi/bỏ theo dõi; nút đổi giữa "+ Theo dõi (N)" và "✓ Đang theo dõi (N+1)". Số người theo dõi hơn 1.000 được rút gọn dạng "1,2k".
 - Công ty chưa có website thì không hiện liên kết.
 
 ### 3.2 Thanh điều hướng nội dung
@@ -66,8 +66,10 @@ Màn hình là trang giới thiệu một công ty: thương hiệu, thông tin 
   - Từ khóa khớp khi xuất hiện trong tên vị trí hoặc kỹ năng của tin.
   - Chọn địa điểm thì lọc ngay; từ khóa lọc khi bấm Tìm kiếm hoặc Enter. Hai điều kiện kết hợp "VÀ".
 - **Dòng đếm:** khi chưa lọc ghi "N việc làm đang tuyển"; khi đang lọc ghi "N việc làm phù hợp với tìm kiếm".
-- **Danh sách:** mỗi tin là một thẻ gồm logo công ty, tên vị trí, mức lương, tên công ty, thẻ địa điểm, thẻ số năm kinh nghiệm và nút lưu việc làm (hình trái tim, bấm để lưu/bỏ lưu). Hiện toàn bộ tin phù hợp, không phân trang.
-- Bấm tên vị trí thì mở trang chi tiết việc làm.
+- **Danh sách:** mỗi tin là một thẻ gồm logo công ty, tên vị trí, mức lương, tên công ty, thẻ địa điểm, thẻ số năm kinh nghiệm và nút lưu việc làm (hình trái tim, bấm để lưu/bỏ lưu) và nút **Ứng tuyển**. Hiện toàn bộ tin phù hợp, không phân trang.
+- Bấm tên vị trí thì mở trang chi tiết việc làm; bấm vùng khác của thẻ không mở màn nào (không mở trang xem trước).
+- Người dùng chưa đăng nhập bấm nút lưu hoặc Ứng tuyển thì được yêu cầu đăng nhập trước, đăng nhập rồi mới lưu/ứng tuyển được. Nút Ứng tuyển dùng luồng ứng tuyển như ở trang chi tiết việc; việc đã ứng tuyển thì nút đổi thành **Đã ứng tuyển**.
+- Từ trang chi tiết việc làm bấm Back quay lại trang này thì giữ nguyên từ khóa, địa điểm đã lọc và vị trí cuộn.
 - **Khi không có tin phù hợp:** hộp "Chưa có việc phù hợp", một dòng gợi ý bỏ bớt bộ lọc và nút **Xem tất cả việc làm** (xóa từ khóa và địa điểm).
 
 ### 3.8 Công ty bạn có thể quan tâm
@@ -100,8 +102,3 @@ Màn hình là trang giới thiệu một công ty: thương hiệu, thông tin 
 | Dòng trong Thông tin chung | 4 |
 | Nút chia sẻ mạng xã hội | 3 |
 | Thời gian hiện thông báo sau khi theo dõi/bỏ theo dõi hoặc sao chép liên kết | 3 giây |
-
-## 5. Câu hỏi còn mở
-
-- Chưa có đặc tả (Google Sheet) cho màn hình này; nội dung dựa trên bản dựng hiện tại. Cần xác nhận lại theo đặc tả khi có.
-- Tiêu chí để một công ty được coi là có độ uy tín cao (hiện huy hiệu) chưa xác định; sẽ bổ sung sau.

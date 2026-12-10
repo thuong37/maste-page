@@ -31,7 +31,7 @@ Màn hình giúp người dùng khám phá các công ty đã xác thực trên 
 - **Từ khóa khớp công ty** khi cụm từ xuất hiện trong tên công ty, lĩnh vực hoặc tên công ty trong các việc đang tuyển.
 - **Khi bấm Tìm (hoặc Enter):** lưới được lọc ngay trên trang này. Chọn xong địa điểm trong bảng 3.2 cũng lọc ngay, không cần bấm Tìm.
 - **Địa điểm khớp** khi công ty có hoạt động tại ít nhất một tỉnh/thành đã chọn.
-- **Gợi ý khi bấm vào ô từ khóa:** lịch sử tìm kiếm gần đây, tối đa 10 từ khóa mới nhất. Chọn một từ khóa thì tìm ngay; bấm Tìm thì từ khóa được lưu vào lịch sử.
+- **Gợi ý khi bấm vào ô từ khóa:** lịch sử tìm kiếm gần đây, tối đa 10 từ khóa mới nhất. Lịch sử này chỉ dùng riêng cho màn Khám phá công ty, không chung với lịch sử tìm việc. Chọn một từ khóa thì tìm ngay; bấm Tìm thì từ khóa được lưu vào lịch sử.
 
 ### 3.2 Bảng chọn địa điểm
 
@@ -54,10 +54,10 @@ Màn hình giúp người dùng khám phá các công ty đã xác thực trên 
 
 - **Số lượng:** **50 thẻ mỗi trang**. Hiện cả công ty hiện không mở việc tuyển dụng.
 - **Thứ tự hiển thị** được quản lý trong hệ thống CMS.
-- **Mỗi thẻ gồm:** ảnh bìa; logo; tên công ty kèm biểu tượng huy hiệu màu cam nếu là công ty có độ uy tín cao (mọi công ty trên màn hình đều đã xác thực, nên biểu tượng này không phải dấu xác thực); dòng "lĩnh vực · quy mô nhân viên"; đoạn giới thiệu ngắn (tối đa 3 dòng) và liên kết **Xem thêm**; nút **Theo dõi** kèm số người theo dõi; nút **Xem trang →**.
+- **Mỗi thẻ gồm:** ảnh bìa; logo; tên công ty kèm biểu tượng huy hiệu màu cam nếu là công ty có độ uy tín cao (công ty có trên 10.000 người theo dõi; mọi công ty trên màn hình đều đã xác thực, nên biểu tượng này không phải dấu xác thực); dòng "lĩnh vực · quy mô nhân viên"; đoạn giới thiệu ngắn (tối đa 3 dòng) và liên kết **Xem thêm**; nút **Theo dõi** kèm số người theo dõi; nút **Xem trang →**.
 - **Hành vi:**
   - Bấm ảnh bìa, tên công ty, Xem thêm hoặc Xem trang → trang giới thiệu công ty.
-  - **Theo dõi:** chưa đăng nhập thì yêu cầu đăng nhập trước. Đã đăng nhập thì bấm để theo dõi/bỏ theo dõi; nút đổi giữa "+ Theo dõi (N)" và "✓ Đang theo dõi (N+1)"; hiện thông báo ngắn 3 giây. Số người theo dõi hơn 1.000 được rút gọn dạng "1,2k".
+  - **Theo dõi:** chưa đăng nhập thì yêu cầu đăng nhập trước; đăng nhập xong công ty đó được theo dõi luôn, không cần bấm lại. Đã đăng nhập thì bấm để theo dõi/bỏ theo dõi; nút đổi giữa "+ Theo dõi (N)" và "✓ Đang theo dõi (N+1)"; hiện thông báo ngắn 3 giây. Số người theo dõi hơn 1.000 được rút gọn dạng "1,2k".
   - Đang ở tab Đang theo dõi mà bỏ theo dõi thì thẻ biến mất khỏi danh sách ngay.
 
 ### 3.6 Khi không có kết quả
@@ -81,7 +81,3 @@ Màn hình giúp người dùng khám phá các công ty đã xác thực trên 
 | Tab | 2 |
 | Dòng giới thiệu trên thẻ | tối đa 3 |
 | Thời gian hiện thông báo theo dõi | 3 giây |
-
-## 5. Câu hỏi còn mở
-
-- Tiêu chí để một công ty được coi là có độ uy tín cao (hiện huy hiệu trên thẻ) chưa xác định; sẽ bổ sung sau.

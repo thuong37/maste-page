@@ -17,11 +17,20 @@ Màn hình gồm, từ trên xuống: thanh tìm kiếm, cột bộ lọc bên t
 
 ## 2. Quy ước chung
 
-- **Bố cục:** màn hình rộng là 2 cột, bộ lọc bên trái (cuộn trang vẫn thấy), danh sách bên phải. Màn hẹp thì bộ lọc nằm phía trên danh sách. Trên màn hình rộng, thanh tìm kiếm dính mép trên khi cuộn xuống; trên điện thoại thì không dính.
+- **Bố cục:** 2 cột, bộ lọc bên trái (cuộn trang vẫn thấy), danh sách bên phải. Thanh tìm kiếm dính mép trên khi cuộn xuống.
 - **Cách lọc:** giữa các bộ lọc là "VÀ" (việc phải thỏa tất cả); trong một bộ lọc cho chọn nhiều giá trị thì là "HOẶC".
 - **Tìm không phân biệt dấu và hoa thường.**
 - **Giữ trạng thái:** từ khóa, địa điểm, nghề, bộ lọc, cách sắp xếp và số trang được giữ trên đường dẫn; mở lại đường dẫn hoặc bấm Back/Forward thì quay lại đúng kết quả đó.
-- **Điện thoại/cảm ứng:** chạm vào việc là mở trang xem trước, không có hiệu ứng rê chuột.
+- **Đăng nhập:** người dùng chưa đăng nhập bấm Lưu việc, Ứng tuyển hoặc Ẩn việc thì được yêu cầu đăng nhập trước.
+- **Huy hiệu Tia Sét** tạm thời không hiện trên thẻ việc ở màn này.
+- **Chú thích khi rê chuột (tooltip):**
+  - Tên việc: tên việc đầy đủ. Tên công ty: tên công ty đầy đủ.
+  - Logo công ty: "Công ty [Tên công ty] tuyển dụng tại EasyCV" (nếu tên đã bắt đầu bằng "Công ty" thì không thêm lần nữa).
+  - Nhãn "+N" kỹ năng: liệt kê các kỹ năng còn lại.
+  - Nút lưu: "Lưu"; khi việc đã lưu: "Đã Lưu".
+  - Nút Xem nhanh: "Xem nhanh việc làm". Nút Ứng tuyển: "Ứng tuyển vị trí này". Nút Ẩn việc: "Ẩn việc làm này khỏi danh sách".
+  - Nhãn tin nổi bật: "Tin tuyển dụng nổi bật".
+  - Nút "Danh mục Nghề": "Mở bộ lọc theo danh mục nghề". Nút xóa trong ô từ khóa: "Xóa từ khóa".
 
 ## 3. Mô tả từng khối
 
@@ -32,7 +41,7 @@ Màn hình gồm, từ trên xuống: thanh tìm kiếm, cột bộ lọc bên t
 - **Khi bấm Tìm (hoặc Enter, hoặc chọn một gợi ý):** danh sách được lọc ngay trên trang này, không chuyển sang trang khác; từ khóa được lưu vào lịch sử và hiện thông báo số việc tìm được. Esc đóng gợi ý.
 - **Gợi ý:**
   - Chưa gõ (dưới 2 ký tự): lịch sử tìm kiếm gần đây + 5 việc đề xuất.
-  - Đang gõ (từ 2 ký tự): tối đa 10 gợi ý từ khóa (tên công ty và tên việc) + 5 việc đề xuất theo từ khóa.
+  - Đang gõ (từ 2 ký tự): tối đa 5 từ khóa gợi ý + 5 việc đề xuất theo từ khóa.
 - **Từ khóa khớp việc** khi mọi từ trong cụm đều xuất hiện trong tên việc, tên công ty, địa điểm hoặc kỹ năng (không tìm trong phần mô tả công việc). Địa điểm khớp theo tỉnh/thành, nếu có chọn quận/huyện thì khớp thêm quận/huyện; "Remote" khớp việc làm từ xa.
 
 ### 3.2 Bảng chọn Danh mục Nghề
@@ -54,27 +63,26 @@ Nút **Xóa lọc** chỉ hiện khi có ít nhất một bộ lọc đang bật
 
 | Kiểu | Cách xếp |
 | --- | --- |
-| Search by AI (mặc định) | việc phù hợp nhất với người dùng lên trước, việc nổi bật ưu tiên |
+| Search by AI (mặc định) | việc phù hợp nhất với người dùng lên trước, tin nổi bật (của công ty mua gói trả phí) ưu tiên |
 | Ngày đăng | mới đăng lên trước |
 | Ngày cập nhật | mới cập nhật lên trước |
-| Lương cao đến thấp | mức lương cao lên trước; tin "thỏa thuận" được coi như mức lương trung bình của thị trường để xếp chung với các tin có lương |
+| Lương cao đến thấp | mức lương cao lên trước; cách xếp tin "thỏa thuận" chưa xác định (xem câu hỏi còn mở) |
 | Cần tuyển gấp | tin tuyển gấp lên trước |
 
 ### 3.5 Danh sách việc làm
 
 - **Số lượng:** 1 cột, **25 việc mỗi trang**. Chỉ hiện việc khớp với tìm kiếm và bộ lọc.
-- **Mỗi thẻ việc gồm:** logo công ty; tên việc; tên công ty (chữ hoa) kèm dấu xác thực nếu công ty đã xác thực; 3 nhãn **lương · kinh nghiệm · tỉnh/thành**; chuyên môn và tối đa **2 kỹ năng** (phần còn lại hiện "+N"); thời gian đăng; nút **Xem nhanh**; nút **lưu việc**. Tin nổi bật có kiểu thẻ riêng.
+- **Mỗi thẻ việc gồm:** logo công ty; tên việc; tên công ty (chữ hoa) kèm dấu xác thực nếu công ty đã xác thực; 3 nhãn **lương · kinh nghiệm · tỉnh/thành**; chuyên môn và tối đa **2 kỹ năng** (phần còn lại hiện "+N"); thời gian đăng; nút **Xem nhanh**; nút **lưu việc**. Tin nổi bật (tin của công ty mua gói trả phí) có kiểu thẻ riêng.
 - **Hành vi:**
   - Bấm tên việc hoặc logo → trang chi tiết việc. Bấm vùng trống của thẻ hoặc nút Xem nhanh → trang xem trước. Cả hai giữ nguyên kết quả tìm kiếm/lọc để quay lại.
   - Rê chuột vào thẻ: dòng thời gian đăng được thay bằng 2 nút **Ứng tuyển** và **Ẩn việc**.
   - **Lưu việc:** bấm để lưu/bỏ lưu, tải lại trang vẫn còn.
   - **Ứng tuyển:** dùng luồng ứng tuyển như ở trang chi tiết việc.
-  - **Ẩn việc:** người dùng không thấy việc đó nữa (kể cả khi tải lại) và việc đó cũng không còn xuất hiện trong các gợi ý (việc đề xuất trong ô tìm kiếm, việc phù hợp ở trang chủ).
+  - **Ẩn việc:** người dùng không thấy việc đó nữa (kể cả khi tải lại) và việc đó cũng không còn xuất hiện trong các gợi ý (việc đề xuất trong ô tìm kiếm, việc phù hợp ở trang chủ). Việc đã ẩn không có cách bỏ ẩn.
 
 ### 3.6 Khi không có kết quả
 
-- Hiện hộp thông báo: tiêu đề "Không tìm thấy việc làm phù hợp", một dòng mô tả ngắn, 6 từ khóa gợi ý bấm vào là tìm ngay, và nút "Xem tất cả … việc làm" (xóa từ khóa và bộ lọc, quay về danh sách đầy đủ). Phân trang ẩn.
-- 6 từ khóa gợi ý hiện là: ReactJS, Java Backend, Marketing, Sales B2B, Kế toán, UI/UX Designer.
+- Hiện hộp thông báo: tiêu đề "Không tìm thấy việc làm phù hợp", một dòng mô tả ngắn và nút "Xem tất cả … việc làm" (xóa từ khóa và bộ lọc, quay về danh sách đầy đủ). Không có từ khóa gợi ý. Phân trang ẩn.
 
 ### 3.7 Phân trang
 
@@ -91,12 +99,9 @@ Nút **Xóa lọc** chỉ hiện khi có ít nhất một bộ lọc đang bật
 | Kiểu sắp xếp | 5 |
 | Lịch sử tìm kiếm | tối đa 7 |
 | Việc đề xuất trong ô tìm | 5 |
-| Gợi ý từ khóa khi gõ | tối đa 10 (từ 2 ký tự) |
+| Gợi ý từ khóa khi gõ | tối đa 5 (từ 2 ký tự) |
 | Kỹ năng hiện trên thẻ | 2 (phần còn lại hiện "+N") |
-| Từ khóa gợi ý khi không có kết quả | 6 |
 
 ## 5. Câu hỏi còn mở
 
-1. Mức lương trung bình của thị trường (dùng để xếp tin lương thỏa thuận) lấy theo cách nào, từ đâu?
-2. Việc đã ẩn có cách bỏ ẩn không?
-3. 6 từ khóa gợi ý khi không có kết quả có lấy từ từ khóa xu hướng của trang chủ không?
+1. Chưa có dữ liệu mức lương trung bình của thị trường, nên chưa xác định cách xếp tin lương "thỏa thuận" khi sắp xếp "Lương cao đến thấp".

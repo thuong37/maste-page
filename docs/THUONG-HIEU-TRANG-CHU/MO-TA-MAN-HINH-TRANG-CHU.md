@@ -22,18 +22,27 @@ Trang chủ giới thiệu một số thông tin có trên nền tảng đến n
 
 - Thanh tìm kiếm bám dưới thanh menu khi người dùng cuộn trang qua vị trí ban đầu của nó.
 - Các khối tự chạy (banner lớn, công ty nổi bật, việc làm nổi bật, mẫu CV) tạm dừng khi rê chuột vào vùng đó.
-- Nút lưu trên thẻ việc làm dùng chung cho mọi khối việc làm; việc đã lưu được giữ lại khi tải lại trang.
-- Rê chuột vào tên việc làm hiện cửa sổ xem trước (preview); bấm vào tên việc mở trang chi tiết việc làm.
+- Nút lưu trên thẻ việc làm dùng chung cho mọi khối việc làm; việc đã lưu được giữ lại khi tải lại trang. Người dùng chưa đăng nhập bấm lưu thì được yêu cầu đăng nhập trước.
+- Rê chuột vào tên việc làm hiện cửa sổ xem trước (mô tả ở mục 2.1); bấm vào tên việc hoặc logo công ty mở trang chi tiết việc làm. Bấm vào vùng trống của thẻ việc không có tác dụng gì.
 - **Chú thích khi rê chuột (tooltip):**
   - Banner (lớn và nhỏ): hiện tên banner (tên chương trình/quảng cáo của banner đó).
   - Logo công ty trên thẻ việc: "Công ty [Tên công ty] tuyển dụng tại EasyCV". Nếu tên đã bắt đầu bằng "Công ty" thì không thêm lần nữa.
   - Logo công ty trong khối Công ty nổi bật: "Công ty [Tên công ty]". Nếu tên đã bắt đầu bằng "Công ty" hoặc "Ngân hàng" thì giữ nguyên tên.
   - Tên việc làm: hiện tên việc đầy đủ. Tên công ty: hiện tên công ty đầy đủ.
-  - Nút lưu: "Lưu"; khi việc đã lưu: "Đã Lưu".
+  - Nút lưu: "Lưu"; khi việc đã lưu: "Đã Lưu" (cùng nội dung ở nút lưu trong cửa sổ xem trước).
+  - Trong cửa sổ xem trước, 3 chip thông tin nhanh hiện chú thích "Địa điểm làm việc", "Kinh nghiệm yêu cầu", "Thời gian cập nhật tin đăng".
   - Huy hiệu Tia Sét: hiện hộp giải thích riêng (xem mục 3.4).
   - Các nút trước/sau: "Banner trước" / "Banner tiếp theo", "Ngành nghề trước" / "Ngành nghề tiếp theo", "Công ty trước" / "Công ty tiếp theo", "Mẫu CV trước" / "Mẫu CV tiếp theo".
   - Nút "Danh mục Nghề": "Mở bộ lọc theo danh mục nghề". Nút xóa trong ô từ khóa: "Xóa từ khóa".
 - **Cách xếp thứ tự bằng điểm:** nhiều khối xếp việc làm theo điểm, việc nào điểm cao hơn được đưa lên trước. Điểm là tổng các nhóm dữ liệu nhân với trọng số ghi ở từng khối.
+
+### 2.1 Cửa sổ xem trước việc làm
+
+Hiện khi rê chuột vào tên việc ở các thẻ việc làm, nằm cạnh thẻ đang xem và không che thẻ đó; rời chuột thì tự đóng. Cửa sổ chỉ gồm thông tin cô đọng, **không có các thẻ tóm tắt** như ở trang chi tiết việc làm. Nội dung từ trên xuống:
+- **Đầu cửa sổ:** logo công ty, tên việc (bấm mở trang chi tiết việc làm), tên công ty (bấm mở trang chủ công ty), mức lương.
+- **3 chip thông tin nhanh:** địa điểm, kinh nghiệm, thời gian cập nhật tin.
+- **Các mục:** Mô tả công việc (danh sách gạch đầu dòng); Yêu cầu ứng viên (danh sách gạch đầu dòng, kèm các nhãn kỹ năng chuyên môn); Quyền lợi (danh sách gạch đầu dòng); Địa điểm làm việc; Thời gian làm việc. Mục nào chưa có dữ liệu thì ẩn (riêng Địa điểm và Thời gian làm việc luôn hiện, chưa có thì ghi "trao đổi khi phỏng vấn").
+- **Hàng nút cuối cửa sổ:** **Ứng tuyển** (mở luồng ứng tuyển vị trí đang xem ở tab mới), **Xem chi tiết** (mở trang chi tiết việc làm) và nút **Lưu** (đồng bộ với nút lưu trên thẻ việc).
 
 ## 3. Từng khối
 
@@ -71,7 +80,7 @@ Dòng "Xu hướng:" gồm 5 từ khóa có lượt tìm kiếm nhiều nhất t
 
 Nội dung do CMS quản lý. Chia làm 3 khối:
 - **Banner thứ nhất (to nhất, bên trái):** số banner có thể hiển thị do CMS quản lý; tự động chuyển sau 10 giây, hiệu ứng chuyển 300ms. Rê chuột vào thì ngừng tự chuyển. Bấm vào chuyển đến trang chủ công ty. Có nút trước/sau và chấm điều hướng.
-- **Hai banner nhỏ bên cạnh:** đặt cố định. Thời gian đổi dựa vào chính sách sau này.
+- **Hai banner nhỏ bên cạnh:** đặt cố định. Thời gian đổi dựa vào chính sách sau này. Bấm vào banner mở trang web của công ty đó.
 
 ### 3.4 Việc làm nổi bật
 
@@ -103,7 +112,7 @@ Nội dung do CMS quản lý. Chia làm 3 khối:
 | Social Presence | Số người theo dõi trên LinkedIn, Facebook, TikTok, YouTube | 15% |
 | Candidate Interest | Lượt tìm kiếm, xem, theo dõi, lưu việc, ứng tuyển trên chính EasyCV | 30% |
 
-- Hiển thị 5 thẻ; cứ 2 giây chuyển một thẻ từ phải qua trái. Có nút trước/sau và liên kết "Xem tất cả".
+- Hiển thị 5 thẻ; cứ 2 giây chuyển một thẻ từ phải qua trái. Có nút trước/sau và liên kết "Xem tất cả" mở màn hình Khám phá công ty. Bấm một thẻ công ty mở trang chủ công ty đó.
 
 ### 3.6 Quảng cáo nâng cấp VIP
 
@@ -125,11 +134,12 @@ Hiển thị tối đa 12 thẻ mỗi trang. Thẻ việc, cửa sổ xem trư�
 - Các nút lọc phong cách: Tất cả, Cổ điển, Sáng tạo, Tối giản, Hiện đại, Chuyên nghiệp. Một mẫu có thể thuộc nhiều phong cách.
 - Dải mẫu chạy vòng liên tục, cứ 2 giây dịch một thẻ, có nút trước/sau.
 - Bấm một mẫu mở trang chỉnh sửa CV với mẫu đó.
+- Liên kết "Xem tất cả" mở danh sách mẫu CV; bấm một mẫu trong danh sách mở trang chỉnh sửa CV theo mẫu đó.
 
 ### 3.9 Ngành nghề và từ khóa phổ biến
 
 Cả hai phần cập nhật lúc 0h hằng ngày.
-- **Khối ngành nghề:** sắp xếp theo số lượng việc làm từ nhiều đến ít; mỗi thẻ gồm tên ngành và số việc làm. Số thẻ ngành nghề được quản lý trong hệ thống CMS. Hiển thị 4 cột × 2 hàng = 8 thẻ mỗi trang, chuyển trang bằng nút trước/sau.
+- **Khối ngành nghề:** sắp xếp theo số lượng việc làm từ nhiều đến ít; mỗi thẻ gồm tên ngành và số việc làm. Số thẻ ngành nghề được quản lý trong hệ thống CMS. Hiển thị 4 cột × 2 hàng = 8 thẻ mỗi trang, chuyển trang bằng nút trước/sau. Bấm một thẻ ngành nghề mở trang Tra cứu việc làm với từ khóa là tên ngành đó.
 - **Khối từ khóa:** sắp xếp theo số lượt tra cứu từ nhiều đến ít, tối đa 25 từ khóa. Mỗi nhãn gồm từ khóa và số việc. Bấm một từ khóa chạy tìm kiếm như ở khối Hero Search.
 
 ### 3.10 Quảng bá thương hiệu nhà phát triển
@@ -165,3 +175,5 @@ Cả hai phần cập nhật lúc 0h hằng ngày.
 ## 5. Câu hỏi còn mở
 
 - Số mẫu CV hiển thị cùng lúc trong khối Khám phá CV chưa ghi trong đặc tả.
+- Nút "Dùng thử VIP 14 ngày miễn phí" ở khối Quảng cáo nâng cấp VIP chưa có xử lý (bấm chưa mở màn nào).
+- Huy hiệu Tia Sét: ở Tra cứu việc làm và Chi tiết việc làm tính năng này đang tạm ẩn; cần xác nhận có tạm ẩn cả ở Trang chủ không.
